@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Tajawal } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const tajawal = Tajawal({
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="ar" dir="rtl" className={tajawal.variable}>
       <body className="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
